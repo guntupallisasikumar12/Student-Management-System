@@ -1,0 +1,24 @@
+1. How do your three layers connect?
+
+The frontend communicates with the backend using HTTP requests through the fetch() API.
+The backend receives the request, processes the logic, and interacts with the MySQL database using SQL queries.
+After the database returns the data, the backend sends a JSON response back to the frontend, which updates the UI dynamically.
+
+
+2. What was the hardest part and how did you solve it?
+
+The hardest part was connecting the frontend with the backend and updating data dynamically without refreshing the page.
+I solved this by using asynchronous JavaScript (async/await) with the Fetch API and carefully handling API responses.
+Another challenge was updating records correctly using PUT requests and maintaining the selected student ID during editing.
+
+
+3. What would you do differently if you had more time?
+
+If I had more time, I would:
+•	Add user authentication/login 
+•	Implement pagination 
+•	Add course-wise charts using Chart.js 
+•	Improve form validation 
+•	Add export to CSV and PDF features 
+•	Deploy the application online using Render or Railway 
+•	Make the UI more modern and interactive 
